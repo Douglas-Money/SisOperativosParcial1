@@ -1,0 +1,18 @@
+# Compilación
+*.o
+*.d
+programa
+build/
+dist/
+results/
+estadisticas.csv
+
+# Sistemas/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
