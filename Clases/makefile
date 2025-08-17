@@ -12,7 +12,7 @@ DEBUG_FLAGS := -O0 -g -DDEBUG
 CXXFLAGS := $(BASE_CXXFLAGS) $(RELEASE_FLAGS)
 
 #Fuentes y artefactos
-SRC := main.cpp persona.cpp generador.cpp monitor.cpp
+SRC := main.cpp persona.cpp generador.cpp monitor.cpp analiticas.cpp
 OBJ := $(SRC:.cpp=.o)
 DEP := $(OBJ:.o=.d)
 EXEC := programa
